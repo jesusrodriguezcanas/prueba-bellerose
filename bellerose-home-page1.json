@@ -1,0 +1,1574 @@
+{
+  "version": "0.4",
+  "title": "Bellerose Spain - Home (Página 1)",
+  "type": "page",
+  "content": [
+
+    {
+      "id": "hdr00001",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#0d1829",
+        "padding": {
+          "top": "15", "right": "60", "bottom": "15", "left": "60",
+          "unit": "px", "isLinked": false
+        },
+        "z_index": 100,
+        "position": "fixed"
+      },
+      "elements": [
+        {
+          "id": "hdr_col1",
+          "elType": "column",
+          "settings": { "_column_size": 20, "_inline_size": 20 },
+          "elements": [
+            {
+              "id": "hdr_logo",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Bellerose Spain" },
+                "image_size": "custom",
+                "image_custom_dimension": { "width": 70, "height": 50 },
+                "align": "left"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "hdr_col2",
+          "elType": "column",
+          "settings": { "_column_size": 80, "_inline_size": 80 },
+          "elements": [
+            {
+              "id": "hdr_nav",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": 0,
+                "layout": "horizontal",
+                "align_items": "right",
+                "color_menu_item": "#ffffff",
+                "color_menu_item_hover": "#b8965a",
+                "color_menu_item_active": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "hero0001",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "height": "screen",
+        "background_background": "classic",
+        "background_color": "#0d1829",
+        "background_image": {
+          "url": "",
+          "alt": "Bellerose Spain Hero - Casa de lujo junto al lago"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(10, 18, 35, 0.65)",
+        "padding": {
+          "top": "120", "right": "80", "bottom": "80", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "hero_col1",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "hero_h1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "La excelencia<br>como principio",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "vw", "size": 5 },
+                "typography_font_weight": "300",
+                "typography_font_style": "italic",
+                "typography_line_height": { "unit": "em", "size": 1.1 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hero_sub",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Una firma inmobiliaria que redefine el estándar desde el criterio y la estructura</p>",
+                "text_color": "#c8c8c8",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 14 },
+                "typography_font_weight": "300",
+                "typography_letter_spacing": { "unit": "px", "size": 1 },
+                "_margin": {
+                  "top": "20", "right": "0", "bottom": "40", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "hero_btn1",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "DESCUBRIR LA FIRMA",
+                "link": { "url": "#", "is_external": false },
+                "align": "left",
+                "background_color": "transparent",
+                "border_border": "solid",
+                "border_width": {
+                  "top": "1", "right": "1", "bottom": "1", "left": "1",
+                  "unit": "px", "isLinked": true
+                },
+                "border_color": "#b8965a",
+                "color": "#ffffff",
+                "color_hover": "#b8965a",
+                "background_color_hover": "transparent",
+                "border_color_hover": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "padding": {
+                  "top": "14", "right": "35", "bottom": "14", "left": "35",
+                  "unit": "px", "isLinked": false
+                },
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "15", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "hero_btn2",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "↓  DESCARGA DOSIER PRESENTACIÓN",
+                "link": { "url": "#", "is_external": false },
+                "align": "left",
+                "background_color": "transparent",
+                "border_border": "none",
+                "color": "#b8965a",
+                "color_hover": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 2 },
+                "typography_text_transform": "uppercase",
+                "padding": {
+                  "top": "0", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": true
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_estr",
+      "elType": "section",
+      "settings": {
+        "structure": "30",
+        "background_background": "classic",
+        "background_color": "#f5f3ef",
+        "padding": {
+          "top": "100", "right": "80", "bottom": "100", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "estr_col1",
+          "elType": "column",
+          "settings": { "_column_size": 35, "_inline_size": 35 },
+          "elements": [
+            {
+              "id": "estr_h2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Una estructura diseñada para crear valor en cada proyecto",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#0d1829",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 36 },
+                "typography_font_weight": "400",
+                "typography_font_style": "italic",
+                "typography_line_height": { "unit": "em", "size": 1.15 }
+              },
+              "elements": []
+            },
+            {
+              "id": "estr_label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Un sistema que estructura cada fase bajo una misma dirección operativa",
+                "header_size": "h5",
+                "align": "left",
+                "title_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": { "unit": "px", "size": 2 },
+                "typography_text_transform": "uppercase",
+                "typography_line_height": { "unit": "em", "size": 1.8 },
+                "_margin": {
+                  "top": "30", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "estr_col2",
+          "elType": "column",
+          "settings": { "_column_size": 30, "_inline_size": 30 },
+          "elements": [
+            {
+              "id": "estr_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Bellerose Spain estructura" },
+                "image_size": "full",
+                "align": "center",
+                "width": { "unit": "%", "size": 100 }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "estr_col3",
+          "elType": "column",
+          "settings": { "_column_size": 35, "_inline_size": 35 },
+          "elements": [
+            {
+              "id": "estr_text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Bellerose Spain opera como una plataforma capaz de abordar proyectos inmobiliarios de principio a fin, integrando promoción, construcción y gestión de activos bajo un enfoque único.</p><p>El resultado son proyectos residenciales de alto nivel en ubicaciones estratégicas, concebidos para ofrecer calidad, eficiencia y una rentabilidad sostenida, con un estándar de equipamiento y servicio alineado con el posicionamiento de la firma.</p>",
+                "text_color": "#555555",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 13 },
+                "typography_font_weight": "300",
+                "typography_line_height": { "unit": "em", "size": 1.9 }
+              },
+              "elements": []
+            },
+            {
+              "id": "estr_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "QUIÉNES SOMOS",
+                "link": { "url": "#", "is_external": false },
+                "align": "left",
+                "background_color": "transparent",
+                "border_border": "none",
+                "color": "#0d1829",
+                "color_hover": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "padding": {
+                  "top": "0", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": true
+                },
+                "_margin": {
+                  "top": "30", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_serv",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "top": "80", "right": "80", "bottom": "80", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "serv_col1",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "serv_inner",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "50"
+              },
+              "elements": [
+                {
+                  "id": "serv_r1c1",
+                  "elType": "column",
+                  "settings": { "_column_size": 50, "_inline_size": 50 },
+                  "elements": [
+                    {
+                      "id": "serv_img1",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": { "url": "", "alt": "Inversión y adquisición" },
+                        "image_size": "full",
+                        "width": { "unit": "%", "size": 100 },
+                        "height": { "unit": "px", "size": 200 },
+                        "object-fit": "cover"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_num1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01",
+                        "header_size": "h6",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 11 },
+                        "typography_font_weight": "400",
+                        "typography_letter_spacing": { "unit": "px", "size": 2 },
+                        "_margin": {
+                          "top": "25", "right": "0", "bottom": "10", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_t1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Inversión y adquisición",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#0d1829",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 22 },
+                        "typography_font_weight": "400",
+                        "typography_font_style": "italic",
+                        "_margin": {
+                          "top": "0", "right": "0", "bottom": "12", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_d1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Identificamos oportunidades en activos y proyectos con potencial, analizando cada operación con criterio estratégico y enfoque de rentabilidad.</p>",
+                        "text_color": "#777777",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 12 },
+                        "typography_font_weight": "300",
+                        "typography_line_height": { "unit": "em", "size": 1.9 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "serv_r1c2",
+                  "elType": "column",
+                  "settings": { "_column_size": 50, "_inline_size": 50 },
+                  "elements": [
+                    {
+                      "id": "serv_img2",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": { "url": "", "alt": "Desarrollo y construcción" },
+                        "image_size": "full",
+                        "width": { "unit": "%", "size": 100 },
+                        "height": { "unit": "px", "size": 200 },
+                        "object-fit": "cover"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_num2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "02",
+                        "header_size": "h6",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 11 },
+                        "typography_font_weight": "400",
+                        "typography_letter_spacing": { "unit": "px", "size": 2 },
+                        "_margin": {
+                          "top": "25", "right": "0", "bottom": "10", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_t2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Desarrollo y construcción",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#0d1829",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 22 },
+                        "typography_font_weight": "400",
+                        "typography_font_style": "italic"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_d2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Ejecutamos proyectos inmobiliarios de alto nivel, combinando diseño, eficiencia y control para garantizar un resultado sólido en cada fase.</p>",
+                        "text_color": "#777777",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 12 },
+                        "typography_font_weight": "300",
+                        "typography_line_height": { "unit": "em", "size": 1.9 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "serv_inner2",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "50",
+                "_margin": {
+                  "top": "50", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "serv_r2c1",
+                  "elType": "column",
+                  "settings": { "_column_size": 50, "_inline_size": 50 },
+                  "elements": [
+                    {
+                      "id": "serv_img3",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": { "url": "", "alt": "Transformación y valorización" },
+                        "image_size": "full",
+                        "width": { "unit": "%", "size": 100 },
+                        "height": { "unit": "px", "size": 200 },
+                        "object-fit": "cover"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_num3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "03",
+                        "header_size": "h6",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 11 },
+                        "typography_font_weight": "400",
+                        "typography_letter_spacing": { "unit": "px", "size": 2 },
+                        "_margin": {
+                          "top": "25", "right": "0", "bottom": "10", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_t3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Transformación y valorización",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#0d1829",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 22 },
+                        "typography_font_weight": "400",
+                        "typography_font_style": "italic"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_d3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Intervenimos activos para incrementar su valor, optimizando diseño, ejecución y posicionamiento dentro de su entorno.</p>",
+                        "text_color": "#777777",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 12 },
+                        "typography_font_weight": "300",
+                        "typography_line_height": { "unit": "em", "size": 1.9 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "serv_r2c2",
+                  "elType": "column",
+                  "settings": { "_column_size": 50, "_inline_size": 50 },
+                  "elements": [
+                    {
+                      "id": "serv_img4",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": { "url": "", "alt": "Gestión y explotación" },
+                        "image_size": "full",
+                        "width": { "unit": "%", "size": 100 },
+                        "height": { "unit": "px", "size": 200 },
+                        "object-fit": "cover"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_num4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "04",
+                        "header_size": "h6",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 11 },
+                        "typography_font_weight": "400",
+                        "typography_letter_spacing": { "unit": "px", "size": 2 },
+                        "_margin": {
+                          "top": "25", "right": "0", "bottom": "10", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_t4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Gestión y explotación",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#0d1829",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 22 },
+                        "typography_font_weight": "400",
+                        "typography_font_style": "italic"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "serv_d4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Gestionamos activos inmobiliarios para optimizar su rendimiento, integrando alquiler y servicios asociados bajo una misma dirección.</p>",
+                        "text_color": "#777777",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 12 },
+                        "typography_font_weight": "300",
+                        "typography_line_height": { "unit": "em", "size": 1.9 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "serv_btn_wrap",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "10",
+                "_margin": {
+                  "top": "60", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "serv_btn_col",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "serv_btn",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "VER SERVICIOS",
+                        "link": { "url": "#", "is_external": false },
+                        "align": "center",
+                        "background_color": "transparent",
+                        "border_border": "solid",
+                        "border_width": {
+                          "top": "1", "right": "1", "bottom": "1", "left": "1",
+                          "unit": "px", "isLinked": true
+                        },
+                        "border_color": "#0d1829",
+                        "color": "#0d1829",
+                        "color_hover": "#ffffff",
+                        "background_color_hover": "#0d1829",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": { "unit": "px", "size": 10 },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": { "unit": "px", "size": 3 },
+                        "typography_text_transform": "uppercase",
+                        "padding": {
+                          "top": "14", "right": "40", "bottom": "14", "left": "40",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_manif",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "background_background": "classic",
+        "background_color": "#0d1829",
+        "padding": {
+          "top": "100", "right": "120", "bottom": "100", "left": "120",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "manif_col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "manif_inner",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "3_3_3" },
+              "elements": [
+                {
+                  "id": "manif_c1",
+                  "elType": "column",
+                  "settings": { "_column_size": 33, "_inline_size": 33 },
+                  "elements": [
+                    {
+                      "id": "manif_div1",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "#b8965a",
+                        "weight": { "unit": "px", "size": 1 },
+                        "width": { "unit": "%", "size": 30 },
+                        "align": "left",
+                        "_margin": {
+                          "top": "0", "right": "0", "bottom": "25", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t1a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "No trabajamos por volumen.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t1b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Trabajamos con criterio.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "manif_c2",
+                  "elType": "column",
+                  "settings": { "_column_size": 33, "_inline_size": 33 },
+                  "elements": [
+                    {
+                      "id": "manif_div2",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "#b8965a",
+                        "weight": { "unit": "px", "size": 1 },
+                        "width": { "unit": "%", "size": 30 },
+                        "align": "left",
+                        "_margin": {
+                          "top": "0", "right": "0", "bottom": "25", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t2a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "No intermediamos.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t2b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Controlamos cada fase del proceso.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "manif_c3",
+                  "elType": "column",
+                  "settings": { "_column_size": 33, "_inline_size": 33 },
+                  "elements": [
+                    {
+                      "id": "manif_div3",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "#b8965a",
+                        "weight": { "unit": "px", "size": 1 },
+                        "width": { "unit": "%", "size": 30 },
+                        "align": "left",
+                        "_margin": {
+                          "top": "0", "right": "0", "bottom": "25", "left": "0",
+                          "unit": "px", "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t3a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "No todo vale.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "manif_t3b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Solo lo que cumple nuestros estándares.",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#b8965a",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garant",
+                        "typography_font_size": { "unit": "px", "size": 24 },
+                        "typography_font_weight": "300",
+                        "typography_font_style": "italic",
+                        "typography_line_height": { "unit": "em", "size": 1.3 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_integ",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "background_background": "classic",
+        "background_color": "#f5f3ef",
+        "padding": {
+          "top": "100", "right": "80", "bottom": "0", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "integ_col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "integ_label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "— Estructura operativa",
+                "header_size": "h6",
+                "align": "center",
+                "title_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "20", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "integ_h2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Integramos todo el proceso<br>bajo una única estructura",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#0d1829",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 44 },
+                "typography_font_weight": "300",
+                "typography_font_style": "italic",
+                "typography_line_height": { "unit": "em", "size": 1.2 }
+              },
+              "elements": []
+            },
+            {
+              "id": "integ_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "VER PROYECTOS",
+                "link": { "url": "#", "is_external": false },
+                "align": "center",
+                "background_color": "transparent",
+                "border_border": "solid",
+                "border_width": {
+                  "top": "1", "right": "1", "bottom": "1", "left": "1",
+                  "unit": "px", "isLinked": true
+                },
+                "border_color": "#0d1829",
+                "color": "#0d1829",
+                "color_hover": "#ffffff",
+                "background_color_hover": "#0d1829",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "padding": {
+                  "top": "14", "right": "40", "bottom": "14", "left": "40",
+                  "unit": "px", "isLinked": false
+                },
+                "_margin": {
+                  "top": "40", "right": "0", "bottom": "60", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "integ_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Villa de lujo con piscina - Bellerose Spain" },
+                "image_size": "full",
+                "align": "center",
+                "width": { "unit": "%", "size": 100 }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_proj",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "top": "100", "right": "80", "bottom": "100", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "proj_col",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "proj_label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "— Proyectos destacados",
+                "header_size": "h6",
+                "align": "left",
+                "title_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "20", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "proj_h2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Proyectos y propiedades definidos por la calidad, la rentabilidad y el detalle",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#0d1829",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 40 },
+                "typography_font_weight": "300",
+                "typography_font_style": "italic",
+                "typography_line_height": { "unit": "em", "size": 1.2 },
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "50", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "proj_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Proyectos Bellerose Spain" },
+                "image_size": "full",
+                "align": "center",
+                "width": { "unit": "%", "size": 100 }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_firma",
+      "elType": "section",
+      "settings": {
+        "structure": "40",
+        "background_background": "classic",
+        "background_color": "#0d1829",
+        "padding": {
+          "top": "0", "right": "0", "bottom": "0", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "firma_col1",
+          "elType": "column",
+          "settings": { "_column_size": 50, "_inline_size": 50 },
+          "elements": [
+            {
+              "id": "firma_label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "— La firma",
+                "header_size": "h6",
+                "align": "left",
+                "title_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "top": "80", "right": "0", "bottom": "25", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "firma_h2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Una firma diseñada para liderar el sector inmobiliario de lujo en España.",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 34 },
+                "typography_font_weight": "300",
+                "typography_font_style": "italic",
+                "typography_line_height": { "unit": "em", "size": 1.25 },
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "30", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "firma_text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Especializada en el desarrollo de proyectos residenciales en ubicaciones prime, con un modelo orientado a la creación de valor y la rentabilidad a largo plazo.</p><p>Este enfoque se apoya en un equipo con experiencia en entornos financieros e inmobiliarios, capaz de abordar cada proyecto con una visión estratégica y un alto nivel de exigencia.</p><p>Con vocación internacional y capacidad para desarrollar, gestionar y evolucionar activos en mercados cada vez más exigentes.</p>",
+                "text_color": "#a0a8b8",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 13 },
+                "typography_font_weight": "300",
+                "typography_line_height": { "unit": "em", "size": 1.9 }
+              },
+              "elements": []
+            },
+            {
+              "id": "firma_quote",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><em>Cada proyecto se analiza de forma individual, con un criterio exigente y una visión orientada al resultado.</em></p>",
+                "text_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 18 },
+                "typography_font_weight": "300",
+                "typography_line_height": { "unit": "em", "size": 1.7 },
+                "_margin": {
+                  "top": "30", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "firma_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "NUESTRO EQUIPO",
+                "link": { "url": "#", "is_external": false },
+                "align": "left",
+                "background_color": "transparent",
+                "border_border": "solid",
+                "border_width": {
+                  "top": "1", "right": "1", "bottom": "1", "left": "1",
+                  "unit": "px", "isLinked": true
+                },
+                "border_color": "#b8965a",
+                "color": "#ffffff",
+                "color_hover": "#0d1829",
+                "background_color_hover": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "padding": {
+                  "top": "14", "right": "35", "bottom": "14", "left": "35",
+                  "unit": "px", "isLinked": false
+                },
+                "_margin": {
+                  "top": "40", "right": "0", "bottom": "80", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "firma_col2",
+          "elType": "column",
+          "settings": { "_column_size": 50, "_inline_size": 50 },
+          "elements": [
+            {
+              "id": "firma_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Interior de lujo Bellerose Spain" },
+                "image_size": "full",
+                "align": "right",
+                "width": { "unit": "%", "size": 100 },
+                "height": { "unit": "vh", "size": 80 },
+                "object-fit": "cover"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_cont",
+      "elType": "section",
+      "settings": {
+        "structure": "40",
+        "background_background": "classic",
+        "background_color": "#f5f3ef",
+        "padding": {
+          "top": "100", "right": "80", "bottom": "100", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "cont_col1",
+          "elType": "column",
+          "settings": { "_column_size": 60, "_inline_size": 60 },
+          "elements": [
+            {
+              "id": "cont_label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "— Contacto",
+                "header_size": "h6",
+                "align": "left",
+                "title_color": "#b8965a",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 10 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 3 },
+                "typography_text_transform": "uppercase",
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "30", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "cont_form",
+              "elType": "widget",
+              "widgetType": "form",
+              "settings": {
+                "form_name": "Contacto Bellerose Spain",
+                "form_fields": [
+                  {
+                    "_id": "field_nombre",
+                    "field_type": "text",
+                    "field_label": "Nombre",
+                    "placeholder": "NOMBRE",
+                    "required": "true",
+                    "width": "100",
+                    "field_html_id": "nombre",
+                    "css_classes": ""
+                  },
+                  {
+                    "_id": "field_email",
+                    "field_type": "email",
+                    "field_label": "Email",
+                    "placeholder": "EMAIL",
+                    "required": "true",
+                    "width": "100",
+                    "field_html_id": "email",
+                    "css_classes": ""
+                  },
+                  {
+                    "_id": "field_telefono",
+                    "field_type": "tel",
+                    "field_label": "Teléfono",
+                    "placeholder": "TELEFONO",
+                    "required": "false",
+                    "width": "100",
+                    "field_html_id": "telefono",
+                    "css_classes": ""
+                  },
+                  {
+                    "_id": "field_mensaje",
+                    "field_type": "textarea",
+                    "field_label": "Mensaje",
+                    "placeholder": "MENSAJE",
+                    "required": "false",
+                    "width": "100",
+                    "rows": "6",
+                    "field_html_id": "mensaje",
+                    "css_classes": ""
+                  },
+                  {
+                    "_id": "field_privacy",
+                    "field_type": "acceptance",
+                    "field_label": "He leído y acepto la <a href=\"#\">Política de Privacidad</a>",
+                    "required": "true",
+                    "width": "100",
+                    "field_html_id": "privacidad",
+                    "css_classes": ""
+                  }
+                ],
+                "button_text": "CONTACTAR",
+                "button_size": "sm",
+                "button_width": "auto",
+                "submit_actions": ["email"],
+                "email_to": "info@bellerosespain.com",
+                "email_subject": "Nuevo contacto desde la web",
+                "input_border_border": "solid",
+                "input_border_width": {
+                  "top": "0", "right": "0", "bottom": "1", "left": "0",
+                  "unit": "px", "isLinked": false
+                },
+                "input_border_color": "#0d1829",
+                "input_background_color": "transparent",
+                "input_color": "#0d1829",
+                "label_color": "#0d1829",
+                "label_typography_typography": "custom",
+                "label_typography_font_family": "Montserrat",
+                "label_typography_font_size": { "unit": "px", "size": 10 },
+                "label_typography_letter_spacing": { "unit": "px", "size": 2 },
+                "label_typography_text_transform": "uppercase",
+                "input_typography_typography": "custom",
+                "input_typography_font_family": "Montserrat",
+                "input_typography_font_size": { "unit": "px", "size": 12 },
+                "button_background_color": "#0d1829",
+                "button_text_color": "#ffffff",
+                "button_background_color_hover": "#b8965a",
+                "button_text_color_hover": "#ffffff",
+                "button_typography_typography": "custom",
+                "button_typography_font_family": "Montserrat",
+                "button_typography_font_size": { "unit": "px", "size": 10 },
+                "button_typography_letter_spacing": { "unit": "px", "size": 3 },
+                "button_typography_text_transform": "uppercase",
+                "button_border_radius": {
+                  "top": "0", "right": "0", "bottom": "0", "left": "0",
+                  "unit": "px", "isLinked": true
+                },
+                "button_padding": {
+                  "top": "14", "right": "40", "bottom": "14", "left": "40",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "cont_col2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 40,
+            "_inline_size": 40,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "cont_addr_title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Contáctanos",
+                "header_size": "h4",
+                "align": "left",
+                "title_color": "#0d1829",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garant",
+                "typography_font_size": { "unit": "px", "size": 30 },
+                "typography_font_weight": "300",
+                "typography_font_style": "italic",
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "30", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "cont_divider",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#b8965a",
+                "weight": { "unit": "px", "size": 1 },
+                "width": { "unit": "%", "size": 40 },
+                "align": "left",
+                "_margin": {
+                  "top": "0", "right": "0", "bottom": "30", "left": "0",
+                  "unit": "px", "isLinked": false
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "cont_addr",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Calle Castellana 000<br>28000 Madrid · España</p><p>T. <a href=\"tel:+34000000000\">+34 00 000 00 00</a></p><p><a href=\"mailto:info@bellerosespain.com\">info@bellerosespain.com</a></p>",
+                "text_color": "#555555",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 13 },
+                "typography_font_weight": "300",
+                "typography_line_height": { "unit": "em", "size": 2 }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "sec_footer",
+      "elType": "section",
+      "settings": {
+        "structure": "3_6_3",
+        "background_background": "classic",
+        "background_color": "#0d1829",
+        "padding": {
+          "top": "40", "right": "80", "bottom": "40", "left": "80",
+          "unit": "px", "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "foot_col1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "foot_logo",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "", "alt": "Bellerose Spain" },
+                "image_size": "custom",
+                "image_custom_dimension": { "width": 60, "height": 45 },
+                "align": "left"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "foot_col2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "content_position": "middle"
+          },
+          "elements": []
+        },
+        {
+          "id": "foot_col3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "foot_links",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:right;\"><a href=\"#\">AVISO LEGAL</a> &nbsp;|&nbsp; <a href=\"#\">POLÍTICA DE PRIVACIDAD</a> &nbsp;|&nbsp; <a href=\"#\">POLÍTICA REDES SOCIALES</a></p>",
+                "text_color": "#606878",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": { "unit": "px", "size": 9 },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": { "unit": "px", "size": 1.5 },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+
+  ],
+  "page_settings": {
+    "hide_title": "yes",
+    "page_layout": "elementor_canvas"
+  }
+}
